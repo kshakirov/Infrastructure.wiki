@@ -1,0 +1,12 @@
+# LXD
+1. Install Lxd  `sudo apt-get -t trusty-backports install lxd`
+
+2. While initing it you will be asked about network and other stuff. Besides, you can make the lxd demon global.Thus it can be accessed from other hosts if they know the password. You can start containers on remote  machines. On the machine which you want to be managed issue
+
+   `lxc config set core.trust_password "some password"`
+
+   then on the machine from which you want to manage the remote one -
+
+   `lxc remote add [NAME] [HOST]`
+
+
