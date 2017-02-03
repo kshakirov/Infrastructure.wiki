@@ -12,4 +12,12 @@
     then, if you want to enter a remote contaner
     
     `sudo lxc exec [NAME]:[CONTAINER NAME]`
+     
+    then you can get an information about some image
+  
+    `lxc image info [NAME]:[IMAGE NAME]`
+
+    and finally you can copy it to the local or any other machine
+
+    `lxc image copy [NAME]:[IMAGE NAME] local:` 
     
