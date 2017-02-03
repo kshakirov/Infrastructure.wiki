@@ -9,4 +9,7 @@
 
    `lxc remote add [NAME] [HOST]`
 
-
+    then, if you want to enter a remote contaner
+    
+    `sudo lxc exec [NAME]:[CONTAINER NAME]`
+    
