@@ -1,7 +1,15 @@
 # LXD
-1. Install Lxd  `sudo apt-get -t trusty-backports install lxd`
+1. ### Installing
+   Install Lxd  `sudo apt-get -t trusty-backports install lxd`
 
-2. While initing it you will be asked about network and other stuff. Besides, you can make the lxd demon global.Thus it can be accessed from other hosts if they know the password. You can start containers on remote  machines. On the machine which you want to be managed issue
+2. ### Creating images
+
+   Create image from your container - 
+
+   `lxc publish my-container --alias my-new-image`
+
+3. ### Managing Images
+   While initing it you will be asked about network and other stuff. Besides, you can make the lxd demon global.Thus it can be accessed from other hosts if they know the password. You can start containers on remote  machines. On the machine which you want to be managed issue
 
    `lxc config set core.trust_password "some password"`
 
