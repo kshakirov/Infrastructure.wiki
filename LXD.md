@@ -28,4 +28,6 @@
     and finally you can copy it to the local or any other machine
 
     `lxc image copy [NAME]:[IMAGE NAME] local:` 
+
+    `lxc remote add staging 167.114.101.163`
     
