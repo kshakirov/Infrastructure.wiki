@@ -31,3 +31,5 @@
 
     `lxc remote add staging 167.114.101.163`
     
+4. ### Managing Containers
+    `lxc launch images:[name] [your-container-name]`
